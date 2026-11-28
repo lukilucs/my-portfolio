@@ -1,0 +1,7 @@
+# mise configuration for my-portfolio
+# https://mise.jdx.dev
+
+[tools]
+# React Router 8 requires Node >= 22.22.0
+node = "26.13.1"
+pnpm = "12.23.0"

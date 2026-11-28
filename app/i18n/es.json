@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Lucas García — Ingeniero de software",
+    "description": "Lucas García es un ingeniero de software de España que construye herramientas y pipelines para agentes de IA: APIs en Go, MCP y flujos con RAG. Descubre sus proyectos."
+  },
+  "meta": {
+    "role": "Ingeniero de software",
+    "location": "España",
+    "language": "Idioma"
+  },
+  "hero": {
+    "tagline": "Ingeniero de software enfocado en herramientas y pipelines para agentes de IA.",
+    "links": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "mail": "Email",
+      "cv": "CV"
+    }
+  },
+  "about": {
+    "label": "Sobre mí",
+    "intro": "Lucas, {{age}} años y soy de España.",
+    "go": "Soy ingeniero de software y estoy metido de lleno en herramientas y pipelines para agentes de IA. Creo que Go encaja de maravilla aquí por su concurrencia, los canales y lo cómodo y rápido que resulta para llevar estas ideas a la realidad.",
+    "languages": "Domino el español como nativo y tengo un inglés técnico con el que puedo trabajar sin problemas."
+  },
+  "projects": {
+    "label": "Proyectos",
+    "items": {
+      "elephantlove": {
+        "title": "Elephantlove",
+        "role": "Frontend · E-commerce",
+        "status": "Público",
+        "description": "Frontend para el ecommerce de mi prima. La primera versión fue un desarrollo full stack con Next.js, Nest.js y Stripe para la pasarela de pagos, pero como el negocio es un hobby y el volumen de negocio es muy pequeño, decidimos transformarlo en una página estática a modo de escaparate para ahorrar costes.",
+        "tags": ["Next.js", "Nest.js", "Stripe", "E-commerce"],
+        "link": "https://www.elephantlove.es"
+      },
+      "car-import": {
+        "title": "Importación de coches desde Alemania",
+        "role": "Proyecto personal · Backend y agentes",
+        "status": "Privado · WIP",
+        "description": "Es lo que hago por las tardes. Combina una API en Go para scraping y gestión con un servicio de agentes (adk-go) apoyado en MCPs y un RAG con inferencia externa para sanear la información y gestionar la importación del vehículo. Por ahora hay pasos intermedios con verificación humana (human in the loop), pero mi idea es que el flujo sea 100% automático.",
+        "tags": ["Go", "adk-go", "MCP", "RAG"]
+      }
+    }
+  },
+  "experience": {
+    "label": "Estudios y experiencia",
+    "text": "Mi trayectoria académica y profesional está resumida en LinkedIn. Si quieres ver el detalle, puedes consultarla allí.",
+    "cta": "Ver en LinkedIn"
+  }
+}

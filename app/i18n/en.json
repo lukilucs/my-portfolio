@@ -1,0 +1,51 @@
+{
+  "seo": {
+    "title": "Lucas García — Software Engineer",
+    "description": "Lucas García is a software engineer from Spain building tools and pipelines for AI agents — from Go APIs and MCPs to RAG workflows. Explore his projects."
+  },
+  "meta": {
+    "role": "Software Engineer",
+    "location": "Spain",
+    "language": "Language"
+  },
+  "hero": {
+    "tagline": "Software engineer focused on tools and pipelines for AI agents.",
+    "links": {
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "mail": "Email",
+      "cv": "Résumé"
+    }
+  },
+  "about": {
+    "label": "About",
+    "intro": "Lucas, {{age}}, and I'm from Spain.",
+    "go": "I'm a software engineer and I'm fully immersed in tools and pipelines for AI agents. I think Go fits wonderfully here because of its concurrency, channels, and how comfortable and fast it is to turn these ideas into reality.",
+    "languages": "I'm a native Spanish speaker with technical English, enough to work smoothly on international teams."
+  },
+  "projects": {
+    "label": "Projects",
+    "items": {
+      "elephantlove": {
+        "title": "Elephantlove",
+        "role": "Frontend · E-commerce",
+        "status": "Public",
+        "description": "Frontend for my cousin's ecommerce. The first version was a full-stack build with Next.js, Nest.js, and Stripe for the payment gateway, but since the business is a hobby and the volume is very small, we decided to turn it into a static showcase page to save on costs.",
+        "tags": ["Next.js", "Nest.js", "Stripe", "E-commerce"],
+        "link": "https://www.elephantlove.es"
+      },
+      "car-import": {
+        "title": "Car import from Germany",
+        "role": "Personal project · Backend & agents",
+        "status": "Private · WIP",
+        "description": "This is what I work on in the evenings. It combines a Go API for scraping and management with an agent service (adk-go) backed by MCPs and a RAG with external inference to clean up the information and manage the vehicle import. Right now there are intermediate steps with human verification (human in the loop), but the goal is for the flow to be 100% automatic.",
+        "tags": ["Go", "adk-go", "MCP", "RAG"]
+      }
+    }
+  },
+  "experience": {
+    "label": "Education & Experience",
+    "text": "My academic and professional background is summarized on LinkedIn. If you want the details, you can check it there.",
+    "cta": "View on LinkedIn"
+  }
+}
