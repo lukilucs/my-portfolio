@@ -48,6 +48,15 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Meta />
         <Links />
+        {import.meta.env.VITE_CF_BEACON_TOKEN ? (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({
+              token: import.meta.env.VITE_CF_BEACON_TOKEN,
+            })}
+          />
+        ) : null}
       </head>
       <body>
         {children}
